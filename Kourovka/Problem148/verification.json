@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-14-8",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "b5c78d943a682c68d261fd3729a67417e9a118ffd3ac2e1aa2da1495b3d10a99",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "The recorded builds gave matching exports, and the main theorem passed frozen statement comparison, the axiom audit, both Lean kernel checks and Nanoda.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K148.Endpoint",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "343ae4697db30b96085d910fe24a7516ed242726619be57f4748516be550f800",
+  "axiom_audit": {
+    "declaration": "K148.kourovka_14_8",
+    "output": "'K148.kourovka_14_8' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "5e3fd9e5e0adea595c52fbb056ed4f62c1a4dd5488ff1e411e2ab95630fad3b6"
+  }
+}

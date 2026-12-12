@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-15-37",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "62dd3fc2dea3830ee294f523c1c143c8f1782d744c4ab9b3b070750ee5109d50",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "The recorded clean build, axiom audit, standard and paranoid kernel checks, Nanoda and comparison of the theorem and six definitions all passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K1537",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "61454a979834ab3e8e8b82fabc3287b0d277a1d65c50f6fba4b0b155095cfa92",
+  "axiom_audit": {
+    "declaration": "K1537.notebook_15_37",
+    "output": "'K1537.notebook_15_37' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "2af0e1fb172eee9682462db302ae228871bbf68b369ff485b2175acca07468d8"
+  }
+}

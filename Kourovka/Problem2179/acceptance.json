@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-79",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "7fefdb6b9ab9528103353a81cb172efe48718b2f008f2530043573aaa869deb5",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K2179.answer",
+  "scope": "Lean requires a nontrivial group with a left-invariant linear order. It chooses a single finite generating family before quantifying over the group elements. The limit uses shortest signed words in the generated subgroup itself and runs over all natural exponents.",
+  "decision_record_sha256": "58085b7f5190f48895c5b95f5721a80a1363b7bf7bcd90d0c80180ad22bd5a8a",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-7-25c",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "39c79670f6cf8de00c77cc66455efc6299ce8a3acc841659c45fc899c133d818",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "Both recorded proof exports agreed, and the axiom audit, strict statement comparison, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.35.0",
+  "mathlib": "074063781836922cb02701cd12943c9f51731afa",
+  "dependencies": {
+    "mathlib": "074063781836922cb02701cd12943c9f51731afa",
+    "small_groups": "4a302a9ce13b5aa39f1db413df511be39df4ef31"
+  },
+  "lake_target": "K725",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "db20da4c5a090a3a79fff44576499a28b52088383b0d18cc09f3f821e1aee769",
+  "axiom_audit": {
+    "declaration": "K725.kourovka_7_25_c",
+    "output": "'K725.kourovka_7_25_c' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "df137e1b0d384488370cf5d1496a3f53b0a239a37ef3f5f592886ceb3fd41783"
+  }
+}

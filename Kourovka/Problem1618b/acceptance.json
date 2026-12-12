@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-16-18b",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "09d2bd669ac13a00a9d88531f7fc60d361a5636e873e038bafcda08547ffc316",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K1618.kourovka_16_18b",
+  "scope": "Bludov’s restatement with Martyanov explicitly excludes the trivial subgroup. Lean places the choice of a two-sided order inside the condition on each subgroup, so uniqueness covers all orders. It checks that the nth derived subgroup is trivial and its predecessor is nontrivial, and supplies two generators.",
+  "decision_record_sha256": "491f3bb35ea6d3f48343da3b7a4fb960a4d06335257e6e2667bac47aa04065e9",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

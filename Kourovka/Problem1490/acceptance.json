@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-14-90",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "359d9abb05028a5cd94351b775b7703d44a8e9df5bca5a5e0237b6e0f89ff958",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "Kourovka1490.kourovka_14_90",
+  "scope": "Lean chooses t after the abundance and before the prime, order and group. The order and conjugacy class equations concern the same group. The lower series starts at the whole group at index zero in Lean, so index i − 1 represents γᵢ. The range includes the automatic equality of the trivial subgroups at i = c + 1.",
+  "decision_record_sha256": "8dbb301481336311a0cb2acb3421a0eb8bdec587ac2bdc4aee3d31efbc3e169d",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

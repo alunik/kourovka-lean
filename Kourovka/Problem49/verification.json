@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-4-9",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "07e659d8c4329873ee3756db1831791a84253ac5e87c72162e20d115c354c28e",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "The recorded builds gave matching proof exports, and comparison of the recursive tower and theorem, the axiom audit, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K49",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "8f5e4fde60ef5298458d76d6544d4a2c63b9bca0b2e1a66a641b405f5bc583ea",
+  "axiom_audit": {
+    "declaration": "K49.kourovka_4_9_negative",
+    "output": "'K49.kourovka_4_9_negative' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "c7f160f5af01d9adcb776d4b2caa5cb5294918fe98f9c4f341389932ad4bf7a3"
+  }
+}

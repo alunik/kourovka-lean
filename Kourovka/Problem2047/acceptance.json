@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-47",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "5b99e16a2fc021a7f1e4f725d05698f2f4f1c24530ec08fa6c16371a998c1ca7",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K2047.kourovka_20_47",
+  "scope": "The Notebook defines topological freeness by density of points with trivial stabilizer. Lean proves failure of precisely this density for an injective action by homeomorphisms, proves every point orbit dense and puts every Dirac mass in the weak closure of every probability orbit.",
+  "decision_record_sha256": "c86f5d3ac5d6fbfb6fd65e33280020c976f59a2faf683c37304da3f0c9d012ff",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

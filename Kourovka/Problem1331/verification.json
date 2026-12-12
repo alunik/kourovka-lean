@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-13-31",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "8351db595bdf2942bcaf1c28d09945c29c9ee97ef4b671f24cb27b7dc9ad5890",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "The recorded clean build, frozen statement comparison, axiom audit, both Lean kernel checks and Nanoda check passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K131",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "bdb54f0a442a38218a7b39274fbf422e573a17ffe08efd2f5f4fc28baf67811f",
+  "axiom_audit": {
+    "declaration": "K131.kourovka_13_31",
+    "output": "'K131.kourovka_13_31' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "853074004dfe632d5b0115f9365dcf5002c1bc57b723c9741c1ed52deda65441"
+  }
+}

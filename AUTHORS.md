@@ -1,5 +1,10 @@
 # Credits
 
+The [second December collection](docs/nilradical-v2/round-2.md) is also by
+**Nilradical v2.0.0**. See the individual records for mathematical sources
+and credits, including the Small-Groups dependency of 7.25(c) and the
+[Burnside port in 19.39](Kourovka/Problem1939/BURNSIDE.md).
+
 **[Nilradical v2.0.0](docs/nilradical-v2/README.md)** contributed the December
 2026 proofs and Lean formalizations. Each project identifies its problem
 proposer, the earlier mathematics it uses and the exact scope of the new

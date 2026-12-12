@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-98a",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "ab8c462995082a3d3ab72e25563a64ebf108f838a1094cdabef1531b7054aed6",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K1798.kourovka_17_98a",
+  "scope": "Lean tests the identities of G using every word in finitely many variables and every assignment of its variables. A countable list of finitely generated groups satisfying these identities represents every finitely generated member up to isomorphism. For each increasing sequence of normal subgroups, the conclusion gives a stage after which that sequence is constant.",
+  "decision_record_sha256": "5c269510cc4f5b91ee1c75b339a095d8ea2e8deba2059eda38a2784d31769375",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

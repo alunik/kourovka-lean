@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-14-84",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "fa07058afdcf0edff70d89f965a7910a528426180de2b7821421256e7b2b235e",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K1484.notebook_14_84",
+  "scope": "Lean models relatively free groups by word functions on one group and proves the universal property. In rank three an injective endomorphism sends h to a generator. In rank four an automorphism sends a generator to the standard image of h. The basis formulation verifies nonprimitivity in rank three and identifies the included subgroup with the one on the first three letters.",
+  "decision_record_sha256": "45893a1d3328d7ba4d43fcf6ca1646bf43d3f663a3c6a4bf2fbe585b6ad0e39e",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-10-19",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "28e64e8acd3ef91c371b2fc51cdf6f294bd2d0a9b92e4d7a315f7a98ad1a11ee",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "Two recorded builds gave matching exports for the general criterion, which passed statement comparison, the axiom audit, both Lean kernel replays and Nanoda.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "Kourovka1019.Theorem",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "433a10ff670900b148c34ded60d6030ff8070de3674abf4a441e61ad6483119d",
+  "axiom_audit": {
+    "declaration": "Levchuk.kourovka_10_19",
+    "output": "'Levchuk.kourovka_10_19' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "01c4d1a8485faed0e80722c651fe555cd77361a824911f5e4491fdf693a1d090"
+  }
+}

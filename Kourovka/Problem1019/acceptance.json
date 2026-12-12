@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-10-19",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "28e64e8acd3ef91c371b2fc51cdf6f294bd2d0a9b92e4d7a315f7a98ad1a11ee",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "Levchuk.kourovka_10_19",
+  "scope": "Levchuk asks for equality of two families of subsets. Lean tests each subset of the same ring for normality under a ∘ b = a + b + ab and for additive subgroup closure with all brackets. It proves that these predicates agree everywhere exactly when the three ring conditions hold. Every element must have a two-sided inverse under ∘, the radical-ring hypothesis.",
+  "decision_record_sha256": "2192ac19dfdcc7f2df27cc9976e607942bcd1496b29fd3fda3ac2bcab3cc9158",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

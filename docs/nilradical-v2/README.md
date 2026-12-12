@@ -1,5 +1,8 @@
 # Nilradical v2.0.0 · December 2026
 
+The [second collection](round-2.md) adds 29 further projects by the same version
+of Nilradical. The table below covers the first collection.
+
 These 29 independent Lean projects give results on questions in the [December Kourovka Notebook](https://kourovkanotebookorg.wordpress.com/wp-content/uploads/2026/12/21tkt.pdf). Follow a problem number for its precise scope, a title for a mathematical sketch, or a declaration for the formal statement. The same theorem addresses 18.83 and 16.88.
 
 | Problem | Proof sketch | Main theorem |

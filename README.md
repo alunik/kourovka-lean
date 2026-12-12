@@ -8,6 +8,10 @@ Complete, kernel-checked Lean proofs answering selected problems from
 Each entry connects the original question to a precise formal statement,
 its proof, and reproducible verification instructions.
 
+**12 December 2026.** The [second Nilradical v2.0.0 collection](docs/nilradical-v2/round-2.md)
+adds 29 standalone Lean projects, each with a mathematical sketch, a comparison
+with the original question and instructions for checking the proof.
+
 **December 2026.** The [Nilradical v2.0.0 collection](docs/nilradical-v2/README.md)
 contains 29 standalone Lean projects, with mathematical notes, original
 problem references, source manifests and per-project build instructions.

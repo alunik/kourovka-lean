@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-55",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "3b857806e7f5551936ac002a0a1e0fc922b4684905f362c18d56e393f2b58677",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K855.kourovka_8_55",
+  "scope": "Lean expresses a quasivariety through finite multiplication tables and direct products. It proves closure under extension products and a unique ordered list of indecomposable factors for each class satisfying a nontrivial law. Separately checked Lean results relate the table definition to finite implication rules and construct the free monoid and free semigroup equivalences.",
+  "decision_record_sha256": "3366e96c9dc2147373b2a95dcbd746186c5111dc121485be962b5ebab880225e",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

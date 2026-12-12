@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-9-65",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "ee138eaaad43a88c202cf5bfe6aca0c7509287bc1349cadcac0da9346c47b219",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K965.kourovka_9_65",
+  "scope": "Sysak asks whether G = AB forces periodicity when A and B are periodic and G is locally soluble. Lean requires solubility of every finitely generated subgroup, finite order for every element of each factor, and an actual expression g = ab for every g in G. An element of infinite order then disproves the proposed implication.",
+  "decision_record_sha256": "e29103570ccf4c4a92ab1530349f7f27e81bfdcc206b73a21cbf38669e940ad4",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

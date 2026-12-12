@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-19-6b",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T18:06:46.006Z",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "a8200b11a8948ac97b127dcbccdc00f7a51c913fd6bae7913d71886ba0b26227",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "main_statement": "K196.kourovka_19_6b",
+  "scope": "Lean takes two generating subgroups with the alternating normal form and with each properly containing their intersection H. It proves the pushout property and the equivalence between testing all subgroups and testing all subsets as in 19.1. The law is a nonidentity free word vanishing under every substitution in H.",
+  "decision_record_sha256": "3bdfbe4a5c6c465d35fe4da2d2cde3fcb01449678f57de2d229a2d5544b98a74",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "a16ad13520d56a778031b341c2fdd2f085b7adc465b0cbfa4f943826e2141e9b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

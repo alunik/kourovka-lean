@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-45",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "340752ade95cb80178f70ec1ad95d8204a9adef1",
+    "manifest_sha256": "5b7587280885484e71d18d3a32e9f6000b9ce946af4f17904ad00f436c2ecb54",
+    "batch_sha256": "c82b609e3082110b3131a1c477df7b06033e5c5c559697d125464e5f9f66dcd4"
+  },
+  "scope": "Two recorded builds produced matching exports of both theorems, and statement comparison, axiom audits, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "Merzlyakov",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "05024c30828a550b97e0682f0bc78b89515a2300179f397f3cdb74dcde5bb006",
+  "axiom_audit": {
+    "declaration": "Merzlyakov.kourovka_8_45",
+    "output": "'Merzlyakov.kourovka_8_45' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "96d43d1886d7d66a69176c1432967bc62da8aed2885b226014432972ca36f050"
+  }
+}
