@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-16-47",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "bc33a653d666647f39a58a718a24aff593db8f134fd7f3225e3d47219117a947",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds, statement comparison, axiom audit and Lean and Nanoda proof replays passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Conrad",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "963d81704018d398b2c13634a2ab9dadabdc232dc084f0681dc3130337ac50c7",
+  "axiom_audit": {
+    "declaration": "Conrad.kourovka_16_47",
+    "output": "'Conrad.kourovka_16_47' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]",
+    "log_sha256": "3fbd79cae6ae941607921d709ce907b1c0f4d54d40799a54d2bbf00531820290"
+  }
+}

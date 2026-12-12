@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-6-39",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "d25217606972237599a8262a1e60f06f9eccd1dd5163ade2201163f3376a09ee",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds produced matching exports, and the statement, definitions, axiom audit, Lean kernel checks and Nanoda replay all passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Cartesian",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "1a3f2998f312e61e8b10271bef295efcc4a29481fb33497dd3ce3373fb4a73cb",
+  "axiom_audit": {
+    "declaration": "Cartesian.kourovka_6_39_cartesian",
+    "output": "'Cartesian.kourovka_6_39_cartesian' depends on axioms: [propext, Classical.choice.{u}, Quot.sound.{u}]",
+    "log_sha256": "1dfc061d1aeb6fc005df9293d536d6f7f84b4994de53a7dbf567446148834917"
+  }
+}

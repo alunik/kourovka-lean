@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-44",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "5e94758ffd7e247e9ea407335f718460e6d2c18af4cdcfb3940758e3ea38e6bd",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three recorded builds produced identical theorem exports, accepted by the Lean kernel checks, Nanoda and a restricted statement comparison with only the three standard axioms.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Kohl",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "5e94758ffd7e247e9ea407335f718460e6d2c18af4cdcfb3940758e3ea38e6bd",
+  "axiom_audit": {
+    "declaration": "Kohl.kourovka_20_44",
+    "output": "'Kohl.kourovka_20_44' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "ac401b83e88d27225ea9c0cd77e7660e3942af4e9e39eec187995cbf415f57a2"
+  }
+}

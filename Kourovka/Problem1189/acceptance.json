@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-11-89",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "8cbfe13491c316d5d10e2a423b1f66375645107b8ff649b830fe6115a7ce07e4",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Rychkov.kourovka_11_89",
+  "scope": "Lean uses all functions from I to ℤ and a surjective additive homomorphism. It expresses the size bound by an injection into the power set of I. One map m serves all inputs, while the solutions may vary with each sequence. Separate declarations construct every output, recover a given image and identify maps on B with finitely additive data.",
+  "decision_record_sha256": "7e373f2fb7e8ffe5ad4df1433cc045169ce8c1ad5a6ed4fdae49300caf74b05d",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

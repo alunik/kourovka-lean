@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-10-55",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "f18a1320e59bbf042c494af9b35c1764ad7ee4c02141ae01e126e4c6e501be3a",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Mader.kourovka_10_55",
+  "scope": "Lean takes each element to be killed by some power of the prime p. It tests arbitrary additive maps from the countable product of E that commute with left composition, requiring each map to vanish on a whole tail. The formal conclusion is precisely the chain and two matrix conditions. The shorter formulation using slenderness of V over S and V₀ over T is a written equivalence.",
+  "decision_record_sha256": "a8f4b1c55d20e6ec5089be4521afbcf1357babadee7932c0b858ee66c8162833",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

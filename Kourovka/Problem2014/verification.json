@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-14",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "0aca76a82fa3cc0c0d2542b5ed08b3b1d0b7aae245c129b199a09cd2d8f1dbe6",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded theorem exports agreed across builds, passed both Lean kernel checks and Nanoda, and matched the reference statement under Comparator.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "K2014",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "e0e2fd93c6bb73ba6b0c9d3b9b0e22ecfafdbb67d1faea1b388ce56475091304",
+  "axiom_audit": {
+    "declaration": "K2014.bergman",
+    "output": "'K2014.bergman' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "aae8c4942c3101e74218fa8c6c769cf5f38b5663a45b617e1d38d7faf7ff9d62"
+  }
+}

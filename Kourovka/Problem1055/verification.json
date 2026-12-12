@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-10-55",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "f18a1320e59bbf042c494af9b35c1764ad7ee4c02141ae01e126e4c6e501be3a",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three recorded builds gave matching proof exports, with Lean and Nanoda replay, an axiom audit and comparison of the theorem and its definitions.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Mader",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "9f7b6e24bef28839999c1c93856983fd4e3944e05dbbbe92c43df9c54b955064",
+  "axiom_audit": {
+    "declaration": "Mader.kourovka_10_55",
+    "output": "'Mader.kourovka_10_55' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "909987096b594dd3dac53affbb3a8bca9fea5021bb56cdf41e5399ec02e04af7"
+  }
+}

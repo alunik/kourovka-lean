@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-103",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "8b187956c1a9b196063d44887636f37043ba9d92d3f1087d39e74bc798b1f1c3",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded independent builds gave matching theorem exports, and both Lean kernel modes, Nanoda, statement comparison and the three-axiom audit passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "ProdMin",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "3865ad4696831628dda3658ffbabe4b521a05115da47f5dec2fb8841a707b363",
+  "axiom_audit": {
+    "declaration": "ProdMin.kourovka_21_103",
+    "output": "'ProdMin.kourovka_21_103' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "c09924231725aedfe2240143d96b7db7db2062685f46cecdfe0803f236cb8f1d"
+  }
+}

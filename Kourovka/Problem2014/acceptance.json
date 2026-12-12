@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-14",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "0aca76a82fa3cc0c0d2542b5ed08b3b1d0b7aae245c129b199a09cd2d8f1dbe6",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "K2014.bergman",
+  "scope": "Lean defines the generated variety by all group identities valid in G. It asks for a subgroup of G with the coproduct universal property for two copies and rules out every such subgroup for three. Any embedding identifies a coproduct with its image, so this tests arbitrary embeddings.",
+  "decision_record_sha256": "ac536f57e5334854c42b728352bbc9e95da9f429f42b7f148e48c9fa32150c88",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

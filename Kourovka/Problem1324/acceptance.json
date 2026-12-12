@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-13-24",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "82cfeb58a1fb2494bd6c5b75dc6f56ef81bfe3843ba3816642338c8f92cbe2de",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "K1324.kourovka_13_24",
+  "scope": "Lean follows the Hausdorff convention stated on the first page of Zelenyuk’s 1997 paper. It counts every ultrafilter containing the identity neighbourhoods, including the principal one at 1. One subgroup is proved open in G, countable and infinite, with every element squaring to 1. Its exponent is therefore exactly two. Without separation the indiscrete cyclic group of order three would be a counterexample.",
+  "decision_record_sha256": "5a404ad07bec0b8b7f9e5ac3167cd2c8dd3afd2004ab2f3c59abc8ac48770f34",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-19",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "8f1cf703389de00af4d52a1b628eb72394fd32c9082fabd0bf0c4e4a5cae0987",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded clean build compiled all 63 Lean modules with only the three standard axioms at both endpoints, and a fresh Lean kernel replay passed. This project has no recorded Comparator or Nanoda check.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Caprace",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "75c9292a9e9fe7c22ea8b540a7025d39378ef180a8c2a4806dfe92b54375d834",
+  "axiom_audit": {
+    "declaration": "Caprace.kourovka_20_19",
+    "output": "'Caprace.kourovka_20_19' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "4dea9277c9d711a56a613fade63da58d5dc04b88f91fa460d21126e3b885e963",
+    "lean_replay_log_sha256": "3245a2fab7991102a87e66b399594e7212cd560d256e9524c146ada49764b84f"
+  }
+}

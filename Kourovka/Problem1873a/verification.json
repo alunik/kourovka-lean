@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-18-73a",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "c23d57cf3fcf5ec02a062aa2f1f1ab9070c2d515bb1d6d7f13d37c36a7c4454c",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded clean builds produced identical theorem exports, accepted by the ordinary and paranoid Lean kernels and Nanoda, and the statement passed Comparator.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Embedding",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "39c569c216048d5cec0985076af09ba654e11c7000a5f3c7c7b8bf66628dd86a",
+  "axiom_audit": {
+    "declaration": "Embedding1873.kourovka_18_73a",
+    "output": "'Embedding1873.kourovka_18_73a' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "aac3a6ab37d079e7d849b2b639dd3beb9a827d5b74b5a8c330af6a3dcf6c1409"
+  }
+}

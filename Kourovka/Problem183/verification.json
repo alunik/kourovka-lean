@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-18-3",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "fd2133902fc1bf71e9490e3db05044b79f0ff66f967042bc806e3b9534aac629",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The theorem exports from three builds agreed, and both Lean kernel checks, Nanoda and comparison with an independent statement passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Amberg",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "e965513300b4ee9e02c2914da8c01a3d0ec142bfa674967d594beca7ab700741",
+  "axiom_audit": {
+    "declaration": "Amberg.kourovka_18_3",
+    "output": "'Amberg.kourovka_18_3' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "fe198ed118278dc682005362cf7cb96b62e2a754dcbf0eb3d1dc4c9de58479ab"
+  }
+}

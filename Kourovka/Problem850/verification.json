@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-50",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "963468980fbcb96d049bc4d47518b848f89c98954b7deacfa6e62d2bc9793d4b",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds yielded identical theorem exports, and the statement comparison, three-axiom audit, Lean kernel checks and Nanoda replay all passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Neumann",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "f70a79fab9a384206f21526973a30fde438fcc64b45576298a6d4eea3b3eaae9",
+  "axiom_audit": {
+    "declaration": "Neumann.kourovka_8_50",
+    "output": "'Neumann.kourovka_8_50' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "6f589177d02def97a04541440779dd525f42fb9db792c9bf777fbe39ba6ac04e"
+  }
+}

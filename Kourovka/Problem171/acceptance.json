@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-1",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "67cd79084b10aa2540d2e5ce076667e8391d03c8e01f39449fd9e54cb4656a8e",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Isaacs.notebook_17_1",
+  "scope": "Lean requires a finite group and a family of proper nontrivial subgroups. Unique membership off the identity gives full coverage and pairwise trivial intersections. Two noncommuting elements must lie in the same member. The proof uses the field of 27 elements to exhibit such a family.",
+  "decision_record_sha256": "561e57d5bdb5d809fb5c113a9dfbf59af5de946489e73a26b200112d933de154",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

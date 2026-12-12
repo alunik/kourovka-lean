@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-16-89",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "58a5b65cd9451419c9329e963784f642da9fdd4aa880b3cc8fc059953fdf3976",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Bergman.kourovka_16_89",
+  "scope": "The width convention in 16.88 allows inverses and a separate length bound for each generating set. In Lean the bound comes after the generating set and before the automorphism. The word is a finite list of signed generators whose product is exactly that automorphism.",
+  "decision_record_sha256": "96785bcb914473f0e1844eb997c28b83a2c722c81abe6f5ef2792eec8bd38a23",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

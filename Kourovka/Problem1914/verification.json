@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-19-14",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "bccb833fec15c612079a503c34a602255414a08907c555d4941baf3164a48f54",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds produced identical theorem exports, accepted by both Lean kernel checks and Nanoda, and Comparator matched the reference statement.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Budkin",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "f1a357056f06793ac8a3b72fbd22a4eeff892e97e5a545713c48e9e7ef0449e9",
+  "axiom_audit": {
+    "declaration": "Budkin.kourovka_19_14",
+    "output": "'Budkin.kourovka_19_14' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "b85f9e03c6bf03c27a8ae42d9fd2ecad0007d4a89930f62e2cd23371584aaa3e",
+    "export_audit_sha256": "e9419ca721aad7d973b3c5f90e7e586420ee3f578bc49e8f517aa1a465681487"
+  }
+}

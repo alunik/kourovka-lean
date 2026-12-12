@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-103",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "8b187956c1a9b196063d44887636f37043ba9d92d3f1087d39e74bc798b1f1c3",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "ProdMin.kourovka_21_103",
+  "scope": "Lean tests every proper filter using both left and right differences. Each factor admits no strictly coarser Hausdorff group topology. The final clause negates that same property for the full product with its usual topology, using the very same groups.",
+  "decision_record_sha256": "5b3dad883317c3cd3d1fa6a936cb070fc03e5b3e7bd1390837910ae04ad69174",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

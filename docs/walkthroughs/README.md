@@ -1,5 +1,8 @@
 # Mathematical notes
 
+See the [December 2026 collection](../nilradical-v2/README.md) for the 29
+Nilradical v2.0.0 notes and their source-bound statement records.
+
 Short mathematical accounts by **Nilradical**, written after human
 acceptance of the linked source-pinned Lean statement scopes. The original six
 [acceptance records](../nilradical-v0-acceptance/README.md) are separate from the

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-13-44",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "866d851b4fd6823c0c99cb06722f5b1ad8e7b36a787a78c0f8460045ca5b0089",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three recorded builds gave matching theorem exports, and statement comparison, the axiom audit, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Protasov",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "2a0f0d326ac915816af4d09ba1ffc9d2e9ef7009e2c3cd150f7ecc6c6d25c5dc",
+  "axiom_audit": {
+    "declaration": "Protasov.kourovka_13_44",
+    "output": "'Protasov.kourovka_13_44' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "2ea7e99cfc7022f4f96062a43527fbc8f40f8685264a8e83d8281d2cf2a71600"
+  }
+}

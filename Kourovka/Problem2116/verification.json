@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-16",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "fbb6dc44492e0783d967177e27872ac419ae41485501a3902c92ae0b374562bf",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds produced identical theorem exports, with both Lean kernel checks, Nanoda, statement comparison and the three-axiom audit passing.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Width",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "b3f680957be6a3ca4394cebf967c7c29440e68ae246bf1355f0135d576907ea3",
+  "axiom_audit": {
+    "declaration": "Width.kourovka_21_16",
+    "output": "'Width.kourovka_21_16' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "f68c648fa100d8041c34ed8065cabd4e7d5873c41b05c88d4ed9f1b9b2b37b4a"
+  }
+}

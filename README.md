@@ -8,6 +8,11 @@ Complete, kernel-checked Lean proofs answering selected problems from
 Each entry connects the original question to a precise formal statement,
 its proof, and reproducible verification instructions.
 
+**December 2026.** The [Nilradical v2.0.0 collection](docs/nilradical-v2/README.md)
+contains 29 standalone Lean projects, with mathematical notes, original
+problem references, source manifests and per-project build instructions.
+Run Lake inside the relevant project to check its proof.
+
 The solutions to Problems **21.3 (first question), 21.38, 21.40, 21.44,
 21.68 and 21.106** are by **[Nilradical v0](https://nilradical.ai)**.
 See the [result and verification record](docs/nilradical-v0.md).

@@ -1,5 +1,10 @@
 # Credits
 
+**[Nilradical v2.0.0](docs/nilradical-v2/README.md)** contributed the December
+2026 proofs and Lean formalizations. Each project identifies its problem
+proposer, the earlier mathematics it uses and the exact scope of the new
+contribution. The human statement review is documented separately.
+
 The original retained discovery catalogue and its formal proofs are credited to **Nilradical v0**.
 Nilradical uses Codex and GPT Pro for mathematical exploration, independent
 review, Lean development and verification. Original mathematical and code

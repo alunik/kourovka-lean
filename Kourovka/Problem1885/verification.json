@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-18-85",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "53ef06974bd0b0a6dbfa154af4edadd24d3e742cf19bff39f2714a3f644a6c1b",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Both theorems passed the recorded Lean axiom audit, and matching exports of the Notebook theorem passed the ordinary and paranoid Lean kernels, Nanoda and statement comparison.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Roman",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "8f26bff06624d442f3aeeaced24d91a051bef5736c8446d2dd072b48720eec01",
+  "axiom_audit": {
+    "declaration": "Roman.kourovka_18_85",
+    "output": "'Roman.kourovka_18_85' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "d81c7fcf5c7867b5d4ea451fa224413c961b8827dcc53b8218f669c0b4224e1b"
+  }
+}

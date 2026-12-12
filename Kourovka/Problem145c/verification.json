@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-14-5c",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "dffb620cee47cfc9a6cb6ef10967b2be65f14dfa183b22febe012618351c9800",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three recorded builds gave matching theorem exports, and statement comparison, the axiom audit, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Arnautov",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "98e8d9744c84699841b9e3447fd123e59baed128ad02a8047a6a721038f74d04",
+  "axiom_audit": {
+    "declaration": "Arnautov.kourovka_14_5c",
+    "output": "'Arnautov.kourovka_14_5c' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "ba8281f645564813d91b761dfe8388cc31ee47bacaccb20177792c48db698a5e"
+  }
+}

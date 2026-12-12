@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-50",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "963468980fbcb96d049bc4d47518b848f89c98954b7deacfa6e62d2bc9793d4b",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Neumann.kourovka_8_50",
+  "scope": "Lean exhibits a finitely generated group with trivial second derived subgroup. Over its integral group ring one vector spans a nontrivial module, and an explicit linear equivalence identifies the module with its product with itself. For two factors this product is the direct sum.",
+  "decision_record_sha256": "eefefbdbe65fc762a88c0cfa75e5ca90b26bcba1405955d5db4b62f79550febd",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

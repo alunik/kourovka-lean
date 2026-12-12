@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-11-89",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "8cbfe13491c316d5d10e2a423b1f66375645107b8ff649b830fe6115a7ce07e4",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded checks include comparison of the criterion with a separate statement, plus Lean replay, Nanoda replay and an axiom audit covering the criterion and the construction.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Rychkov",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "5e991c655caac9606b9be2af03eb7786b0decc1fdec102eef124d8e3ce4c494d",
+  "axiom_audit": {
+    "declaration": "Rychkov.kourovka_11_89",
+    "output": "'Rychkov.kourovka_11_89' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "35d56006e1df87559505f786d7e826540dafa6b351bcfa10679ff244fa0cbb6b"
+  }
+}

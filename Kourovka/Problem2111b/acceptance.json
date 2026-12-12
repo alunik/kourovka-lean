@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-11b",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "5e34e0e20a094d33d288b4d4f5fcfa2fcd504bb47ad0bf2bf9dbcfcfdb522dad",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Bergman.kourovka_21_11b",
+  "scope": "Lean uses tuples modulo equality on a set in U. Multiplicativity on representatives gives a group homomorphism, and equality of its range with the finite-support permutations gives exactly the required image. A separate Lean proof checks equivalence with a surjection from the usual quotient group onto the finitary subgroup.",
+  "decision_record_sha256": "8cdbc32099f67f308809ce20afb395932e86599e916459795b713728dda6f2a1",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

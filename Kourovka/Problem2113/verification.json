@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-13",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "3fe3b5cf7958944282ca92e0b612ec2da142695272c4fa4ef406eeab4199725b",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds gave matching theorem exports, accepted by both Lean kernel modes and Nanoda, with a successful statement comparison and only the three standard axioms.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Dual",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "3fe3b5cf7958944282ca92e0b612ec2da142695272c4fa4ef406eeab4199725b",
+  "axiom_audit": {
+    "declaration": "MaxDual.kourovka_21_13",
+    "output": "'MaxDual.kourovka_21_13' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "548e9dd5c02de97e4c474f357fcb75ead2df590f74c990c7213c40c6159ca56c"
+  }
+}

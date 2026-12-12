@@ -1,0 +1,21 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-44",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T10:55:29.544Z",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "5e94758ffd7e247e9ea407335f718460e6d2c18af4cdcfb3940758e3ea38e6bd",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "main_statement": "Kohl.kourovka_20_44",
+  "scope": "The generators exchange two disjoint residue classes at the same integer parameter and fix the complement, as required by 17.57. The formal proof supplies a sequence of points in distinct orbits of the generated subgroup. Its counting bound is uniform over all partial transversals, so it applies in particular to each finite restriction of a full transversal.",
+  "decision_record_sha256": "e1fac9aa4c526fa26b88176ef046d29ad9f9e75515624c106f15a97db1dd47ca",
+  "priority_review": {
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "97848a4320e503261627a7b00da98d5af1e0b8cd985b0168eedb5d1c9b21a26b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

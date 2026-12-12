@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-23",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "d82210b04c962d5596eb5960a179a7bb41d096d0dcc65613862f321d70c0327f",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three builds gave matching theorem exports, and both Lean kernel checks, Nanoda and comparison with the independently stated theorem passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Bergman",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "bf3705b45750eed0633c5a280dbaa0f74d75aabd63ed8381bda3e970b5fc91da",
+  "axiom_audit": {
+    "declaration": "Bergman.kourovka_17_23",
+    "output": "'Bergman.kourovka_17_23' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "6f605b2d2ea9361915e9e77061a71f73e4afca9eb174acd76e93b36bec874454"
+  }
+}

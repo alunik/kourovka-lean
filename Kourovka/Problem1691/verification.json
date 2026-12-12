@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-16-91",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "fcc6114b5c3e052102547cdd1b9dc55500ad39c9a23b41068bba0b8e7bde961a",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds, statement comparisons, axiom audits and Lean and Nanoda proof replays passed for both theorems.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "IAG",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "50a9aa7129eaa5abef252dbe0f5e377238ed921bf2443b29fc22005e81df283a",
+  "axiom_audit": {
+    "declaration": "IAG.kourovka_16_91",
+    "output": "'IAG.kourovka_16_91' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "3367113743a307b8f7a846d09b814ba3eb22e091965c3961dafcb57fb4add8e3"
+  }
+}

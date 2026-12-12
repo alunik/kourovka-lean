@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-17",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "30eb92123781258f5266e90cd1d7cc9208d3ed9dd3a56e1ffe0a494d01c0d984",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded builds yielded matching exports, with both Lean kernel modes, Nanoda, statement comparison and the three-axiom audit passing.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Bergman",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "4811a1cef8d4fc435c08bdbca09fd34c1175bb6388ceb650c437bc2970ef7801",
+  "axiom_audit": {
+    "declaration": "Bergman.kourovka_21_17",
+    "output": "'Bergman.kourovka_21_17' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "3d3ccd2bf7491efa4fc9466572ed977985ae93bc63bb213117421fd1ab84a1ad"
+  }
+}

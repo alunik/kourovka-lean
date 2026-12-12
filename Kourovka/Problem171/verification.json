@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-1",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "67cd79084b10aa2540d2e5ce076667e8391d03c8e01f39449fd9e54cb4656a8e",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "Three builds gave the same theorem export, which passed both Lean kernel checks, Nanoda and comparison with an independently stated reference.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Isaacs",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "b10cafbe10a92618cfdbfb38ebeab5bd65691165d6b40382d8ea5cf9ae0f3f1a",
+  "axiom_audit": {
+    "declaration": "Isaacs.notebook_17_1",
+    "output": "'Isaacs.notebook_17_1' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "02cf288fc2fca4b42edd99b94a141efbc4e7e0e94df13f90fdb0920f59fedd1f"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-19-26",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "7aadd605c7b65bc4c4adf8860caf630a09271a82",
+    "manifest_sha256": "decf6ba8919084919708e938df170c1bfe62e98508d70ee0abdab33689495778",
+    "batch_sha256": "0f16c705b2dd7b8e099c3c783368b35c9a147641ff6b8914ce4d4ad7b5eaa675"
+  },
+  "scope": "The recorded theorem exports agreed across three builds, passed both Lean kernel checks and Nanoda, and matched the reference statement under Comparator.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "lake_target": "Hamidoune",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "4fe3593ec4226a24e6f02aeeeb73def57690d964889c5cbaffd358d0848e5b32",
+  "axiom_audit": {
+    "declaration": "Hamidoune.kourovka_19_26",
+    "output": "'Hamidoune.kourovka_19_26' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "190bc42c7eb22e765eba183a5cf428f1f700cc5e9cbc30d584c0ae4cd56b31d8"
+  }
+}
