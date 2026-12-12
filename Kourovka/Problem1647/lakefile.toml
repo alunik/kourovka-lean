@@ -1,0 +1,12 @@
+name = "conrad1647"
+version = "0.1.0"
+defaultTargets = ["Conrad"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4.git"
+rev = "2cabef97b63d3275776b8b060d802de6a6fa1055"
+
+[[lean_lib]]
+name = "Conrad"
+roots = ["Basic", "Selectors", "Primes", "Order", "Roots", "Graph", "Conrad", "Audit"]
