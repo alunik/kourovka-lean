@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-11-69",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "3f9643b81754e0f92c14051c3655013f434c5de3572522215f4f18a21fac8d0b",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K1169.classification",
+  "scope": "Neumann’s flag consists of a point and an unordered pair of other points. Lean represents the pair by a two-element set and the distinguished point by a third entry. It requires transitivity on these flags and excludes transitivity on ordered triples of distinct points. The theorem applies to every infinite set, with no countability or closure hypothesis.",
+  "decision_record_sha256": "a77806cea2dfd45c5730daba5e46d9e8e8b8099cdd45e4652d7f62f4f7570186",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

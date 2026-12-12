@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-11-50",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "20a1a2466211b23bf7176aff9233535bcfdf5b297d8f13942d4b91bf762d9ffc",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K1150.kourovka_11_50",
+  "scope": "Mader asks for a classification using the displayed pullbacks and leaves the equivalence relation open. Lean takes arbitrary additive isomorphisms of the middle groups. Each triple recovers the graph of its map. The assertion that every extension arises this way uses nC = 0 and covers Mader’s highlighted case of torsion-free A.",
+  "decision_record_sha256": "9855611240260e6af3a885eddddbdfde3ddcf6b7d18961a3f44e00e7646934a6",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

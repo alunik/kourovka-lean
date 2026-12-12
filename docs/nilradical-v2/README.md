@@ -1,5 +1,7 @@
 # Nilradical v2.0.0 · December 2026
 
+The [third collection](round-3.md) adds 14 further projects and their proof sketches.
+
 The [second collection](round-2.md) adds 29 further projects by the same version
 of Nilradical. The table below covers the first collection.
 

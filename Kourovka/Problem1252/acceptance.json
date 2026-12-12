@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-52",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "80ffbea0976b44b9df7697069f3b67a8559bbcd299cce5c45509e50dc54ebc73",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K1252.hopfian",
+  "scope": "Lean expresses freeness by the unique extension of every assignment of the generators to any lattice-ordered group. Both left and right multiplication preserve the order. For every group endomorphism preserving joins and meets, Lean proves that surjectivity implies injectivity. This includes every rank in McCleary’s question.",
+  "decision_record_sha256": "7a79801b6f36fe14cd830ae81edcb84834967d0f73f15ef2c48166db0248f933",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

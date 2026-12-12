@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-118",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "82f034344286675d1e64c2f27d6c56f3228ac3942eb97b0d21434d67928699f9",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K21118.kourovka_21_118",
+  "scope": "Thom asks for one group excluded from every quotient presentation of the stated kind. Lean fixes a single permutation group and allows the covering group to lie in any universe. It rules out a left-invariant finitely additive probability on all subsets of the kernel, the discrete amenability criterion.",
+  "decision_record_sha256": "806803a9a1f7885ab89e1fa22607f1804b60601d3206991cf96564baeaa44944",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,5 +1,8 @@
 # Credits
 
+The [third December collection](docs/nilradical-v2/round-3.md) is by **Nilradical v2.0.0**.
+The project records credit the problem proposers and earlier mathematical work.
+
 The [second December collection](docs/nilradical-v2/round-2.md) is also by
 **Nilradical v2.0.0**. See the individual records for mathematical sources
 and credits, including the Small-Groups dependency of 7.25(c) and the

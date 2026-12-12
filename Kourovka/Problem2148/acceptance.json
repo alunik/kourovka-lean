@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-48",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "ec28188c605fbfddc99017c8e6f98e50e9bb3f63389daf9de0e1b01c43c3cef5",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K2148.kourovka_21_48",
+  "scope": "Lean excludes every injective homomorphism from the free group on two generators. Any nonabelian free subgroup would contain such a pair. For one function on the same group, Lean gives a single defect bound, the integer power identity expressing additivity on each cyclic subgroup, arbitrarily large positive values and a pair witnessing failure of additivity.",
+  "decision_record_sha256": "b93fd5bab93ebfc07e7cabe7d490e0e1eb23de65d1fc8acba2653597b0701e40",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

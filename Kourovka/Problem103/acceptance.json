@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-10-3",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "370e91982a7e467b803a6b8ddf840a841ea6cefd689842feee90f3ed61150fdb",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K103.kourovka_10_3",
+  "scope": "Anashin allows a characterization by bases or by generating groups. Lean takes the first route. One interpretation of all coefficient names in each group must work for every variable assignment and every identity. Minimality compares the resulting classes of groups across all choices of coefficient names and excludes the trivial class.",
+  "decision_record_sha256": "c8b572ea06ce0aa25c2dae06d98f881ea2b36f1a5d40266c3ba26ca2aa0da501",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

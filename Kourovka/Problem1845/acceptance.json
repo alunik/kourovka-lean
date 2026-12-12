@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-18-45",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-12T21:19:12.506Z",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "ff31801a3a16cb1d2ec2ab4aab3cf3fe02592e9164cdcfe6ba5d2e4f78eaae82",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "main_statement": "K1845.answer",
+  "scope": "Lean takes a group of order pⁿ and nilpotency class n − 1, counts the distinct derived subgroups starting at γ₂ and proves that the indicated derived term is trivial. Keller’s central series contains this entire tail. The bound is nondecreasing in the count, so the formal result applies directly to his question.",
+  "decision_record_sha256": "39d2a4c75503fd58bc5f7d1ff0e2bb077e28029e8d2c11535b638f2d2363d94c",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-12T21:19:12.506Z",
+    "accepted_wording": "We found no earlier complete solution in the sources checked through 12 December 2026.",
+    "decision_record_sha256": "3e07b4f7726e4b98e6587a0667dd188f215278d2717a7fad14e8847883599583",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

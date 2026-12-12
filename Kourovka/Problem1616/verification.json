@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-16-16",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "24ea6160c2b035020f005f4dc92148ca70a120f8db52c86c05c439c3d1de68c0",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "scope": "Two clean builds, kernel replay, the axiom audit and Nanoda passed. Comparator missed a deliberately changed exponent. A separate Lean equivalence proof and a structural check both caught the change and matched the original definitions.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K1616",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "b6a6d1d4feeb8584a9ec6fdf0670c48badaabbb04e2e425946269d71f84623cb",
+  "axiom_audit": {
+    "declaration": "K1616.kourovka_16_16",
+    "output": "'K1616.kourovka_16_16' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "9c18253001817cba32bfc6e461d3356b336ff64d15f21619ccbc3fed137592c4"
+  }
+}

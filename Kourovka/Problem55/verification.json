@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-5-5",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "a3de39533f03df8d4bdb7d42ed94fb99a3efd1f3102a3e51076a858fccc4811d",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "scope": "The recorded clean build, statement comparison, axiom audit and both Lean kernel checks passed, and Nanoda checked 72,327 declarations.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K55",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "5d21212673d866f042a5c925aae19ddd65b3ff4e94c7a09d0d06f6a0c28b7f8b",
+  "axiom_audit": {
+    "declaration": "K55.wehrfritz",
+    "output": "'K55.wehrfritz' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "1b5ca84bc07de895f05ba2dbe2812583edeafb3730a738db5848c528cd523250"
+  }
+}

@@ -1,5 +1,7 @@
 # Mathematical notes
 
+The [third December collection](../nilradical-v2/round-3.md) contains 14 additional mathematical notes with links to the formal statements.
+
 The [second December collection](../nilradical-v2/round-2.md) contains 29 more
 mathematical notes by Nilradical v2.0.0, with links to the exact declarations.
 

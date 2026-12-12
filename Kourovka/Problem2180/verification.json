@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-80",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "ba1bb50f9d9553b184cdc61c9ad1da67b530c08063147d3c1c6771ef4c641363",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "scope": "A clean build of the final theorem and its dependencies passed the statement comparison, axiom audit, ordinary and paranoid kernel checks, Nanoda and Comparator.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K2180",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "9de324ebdc53ad280ea67c2a5c07f5393379e64e1042d1c0d2ad89bd8182d335",
+  "axiom_audit": {
+    "declaration": "K2180.answer",
+    "output": "'K2180.answer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "7f34562a8f0f7180c681ae378632f41420e53e6e7147d20ec0de32f7c3f1c191"
+  }
+}

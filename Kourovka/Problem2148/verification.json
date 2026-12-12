@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-48",
+  "reviewed_on": "2026-12-12",
+  "source": {
+    "revision": "cddd1590dcb0baae8061bdd512e913a94aab054f",
+    "manifest_sha256": "ec28188c605fbfddc99017c8e6f98e50e9bb3f63389daf9de0e1b01c43c3cef5",
+    "batch_sha256": "74a51a68a17411932fb86e5e3ba8b2292bd8d7a22cf1eebe0afeaab458b7dc9d"
+  },
+  "scope": "Two clean builds gave matching objects and theorem statements, and a separate build passed statement comparison, the axiom audit, both Lean kernel checks, Nanoda and Comparator.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K2148",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "a0d393dc0462ed1d628d4d5a66a8cd739fa3583f4380e1442163ce5f14dcae1b",
+  "axiom_audit": {
+    "declaration": "K2148.kourovka_21_48",
+    "output": "'K2148.kourovka_21_48' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "eac88c6a38b0e15b46025a0bee16f9a60cde1c08482c75d1ad97ff44bfeee515"
+  }
+}
