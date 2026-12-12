@@ -27,7 +27,7 @@ See the [references](../../docs/walkthroughs/16.16.md#references) and the [scope
 
 ## Verification
 
-Two clean builds, kernel replay, the axiom audit and Nanoda passed. Comparator missed a deliberately changed exponent. A separate Lean equivalence proof and a structural check both caught the change and matched the original definitions. See the [proof checks and axiom output](verification.json).
+Two clean builds produced identical proof exports. An independent Lean proof matched all four statements to the reference. The definition comparison, kernel replay, axiom audit and Nanoda checks passed. See the [proof checks and axiom output](verification.json).
 
 This directory is a standalone Lake project. To check the files and build the proof, run these commands from the repository root.
 

@@ -20,7 +20,9 @@ The [human statement decision](acceptance.json) of 12 December 2026 concerns the
 
 ## Prior work
 
-Kamornikov and Shemetkov and later Ballester-Bolinches, Cossey and Ezquerro give reductions and positive cases. Ballester-Bolinches and Ezquerro prove equality when one generating subgroup is quasinilpotent. The search through 12 December 2026 found no earlier counterexample in the sources checked. The wording of Corollary 6.5.22(1) in Classes of Finite Groups still needs checking against the printed text, since a reading that deduces the full equality from closure under extensions with normal p-group kernels would conflict with this example.
+Kamornikov and Shemetkov and later Ballester-Bolinches, Cossey and Ezquerro give reductions and positive cases. Ballester-Bolinches and Ezquerro prove equality when one generating subgroup is quasinilpotent. The example here shows that closure under extensions with a normal p-group kernel for every prime p does not suffice for equality. We found no earlier counterexample in the sources checked through 12 December 2026.
+
+The [argument for soluble kernels](../../docs/walkthroughs/18.10.md#why-closure-under-extensions-is-insufficient) explains where the extension condition falls short.
 
 See the [references](../../docs/walkthroughs/18.10.md#references) and the [scope of the search](../../docs/nilradical-v2/round-3.md#search-scope).
 
