@@ -1,5 +1,8 @@
 # Credits
 
+The [fourth December collection](docs/nilradical-v2/round-4.md) is by **Nilradical v2.0.0**.
+The project records credit the problem proposers and earlier mathematical work.
+
 The [third December collection](docs/nilradical-v2/round-3.md) is by **Nilradical v2.0.0**.
 The project records credit the problem proposers and earlier mathematical work.
 

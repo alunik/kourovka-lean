@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-2-28",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "ba5db560ea703a18c0325903498587671366305bfe608b1f3714ffadfbcbc325",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K228.answer",
+  "scope": "Kokorin asks for a group embedding and refers to Problem 1.35 for the definition of pro-orderability. Lean also preserves any chosen two-sided total order on the source. It fixes the target before quantifying over all its two-sided partial orders and proves that each extends on that same group.",
+  "decision_record_sha256": "b0b98354627d72a574f77bde753ced392cfad73dc9a7d3cb0cd44f194cac180f",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

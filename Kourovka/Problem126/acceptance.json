@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-6",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "567f7f4d6ecaf3a7a0ccc4371760676c42ae4c689ecb136de5d9e348900d4d7a",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K126.busetto_negative",
+  "scope": "Busetto asks whether the action on the full normal closure must be a p-group. Lean constructs one finitely generated group and one subgroup at p = 7, proves triviality of its normal core and checks equality of set products with every subgroup. An element of the action quotient survives every power of seven.",
+  "decision_record_sha256": "116cff0112e6470d826fa86edfb112dd3b107e6ed0b49b30491317eecbbc6a5f",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-18-29",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "8f361a93b8d98f7d8e530d9182034d2e3e9e572865180671ba43590465b03620",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K1829.kourovka_18_29",
+  "scope": "Lean requires a finite soluble group to be the setwise product of two abnormal members of the class. It expresses abnormality by testing every subgroup containing H and gHg⁻¹. The conclusion gives closure under surjective images and under passing from G/N and G/M to G/(N ∩ M), which yields finite subdirect closure by iteration.",
+  "decision_record_sha256": "b21e164b00df59c5cbffee1df05abec5a2eb185f87f68bbb1b8a026082c02f34",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

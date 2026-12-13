@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-4-19",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "3a08a90f62e116c4a035e776e1cefbcdf58db55caecce219a6f463dee23edc26",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K419.kourovka_4_19",
+  "scope": "Baer asks about conjugacy or, more generally, abstract isomorphism. Lean uses inclusion among all locally soluble subgroups for maximality and proves that such maximal subgroups exist. A single factor R works for every maximal locally soluble subgroup of Q × R. The countable example satisfies the isomorphism condition and fails the conjugacy condition.",
+  "decision_record_sha256": "44426679433ccbf4720d5709df67a8a6d33ceef15090ad3f11902ca1375566ac",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

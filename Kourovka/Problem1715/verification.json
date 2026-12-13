@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-15",
+  "reviewed_on": "2026-12-13",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "3713c3fd2c2498acf71beed8f3cbdfc7f9d33d87584599e0587148204ff1fe91",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "scope": "The recorded builds and comparison checked the mathematical statement, and the separate export including the program specifications passed the axiom audit, both Lean kernel replays and Nanoda.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K1715",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "85d64b0d6a7bcb6fa4980226a763e2a20ad7e311e37ba3319b54a5a233b8eccb",
+  "axiom_audit": {
+    "declaration": "K1715.bardakov",
+    "output": "'K1715.bardakov' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "4ca4a16a27b86f161729f3255e220fae7618d72fc19a408bdf3228d2e9b5052f"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-5-44",
+  "reviewed_on": "2026-12-13",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "cd37c14302eb10cfb1fde0d73f20c6a4e0ec868d2d65ffa8534e8b96089c2df9",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "scope": "Two recorded builds agreed on the project objects, and statement comparison, the axiom audit, both Lean kernel replays and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K544",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "f7012e7f4cb257a3fcd963fe52c6a8ae64d1495957cc494d893d83755215475f",
+  "axiom_audit": {
+    "declaration": "K544.answer",
+    "output": "'K544.answer' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "6c1128746626c71274335935586f0ad1c799520b1cb7af231da7eae33ce97f15"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-21-116",
+  "reviewed_on": "2026-12-13",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "747bbe9fb5f1c5f0edf4ad36364827c5885cd562a0608a581e70697bf342a45f",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "scope": "The recorded builds produced matching theorem exports, and the statement comparison, axiom audit, Lean kernel replays and Nanoda checks passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K21116",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "77384c7ff2ed796cf55181d09e352c9373ff54240393436d1b4489e9b96c4433",
+  "axiom_audit": {
+    "declaration": "K21116.kourovka_21_116",
+    "output": "'K21116.kourovka_21_116' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "7292239babea131fa644f3a2a51bf78538436063a0085a1a781e6e92339f95ad"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-15",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "3713c3fd2c2498acf71beed8f3cbdfc7f9d33d87584599e0587148204ff1fe91",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K1715.bardakov",
+  "scope": "Bardakov asks for generators of the largest subgroup fixing f itself. The theorem K1715.bardakov identifies that subgroup in the full ring automorphism group. The companion theorems verify concrete functions on finite lists of terms, including the generator output, membership test and factorization algorithm.",
+  "decision_record_sha256": "62a77e88019936ecd3ff8ef5072d2c8423213c76fc8261f4f9833ea4f0e5508f",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

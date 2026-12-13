@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-62",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "0e700323bb87f4cf3f9a46405c91a3431ae063455cf7eb9e7be7843b74fd83d9",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K862.kourovka_8_62",
+  "scope": "Protasov asks for a description among locally compact locally pronilpotent groups. Lean gives necessary and sufficient conditions without using local pronilpotence. Its E-topology tests both intersection with and containment in arbitrary open sets. The compact set and the finite family may depend on the open set, and the same family must work for every qualifying element.",
+  "decision_record_sha256": "f21a4f94955754d17c173b7a7f6b1914b95c343b80f9fb100b839d4511d7805c",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

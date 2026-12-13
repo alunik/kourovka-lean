@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-6",
+  "reviewed_on": "2026-12-13",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "567f7f4d6ecaf3a7a0ccc4371760676c42ae4c689ecb136de5d9e348900d4d7a",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "scope": "Separate builds gave matching theorem exports, and the recorded statement comparison, axiom audit, Lean kernel replays and Nanoda check passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K126",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "6c009eaaafdca849dcf621d9554bc0a27e2b1502fbb909ab4c39d323f7f923d1",
+  "axiom_audit": {
+    "declaration": "K126.busetto_negative",
+    "output": "'K126.busetto_negative' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "38bada62e20e87f65b6219ccea0a2e445e683782914b2b746d0a52af3820563a"
+  }
+}

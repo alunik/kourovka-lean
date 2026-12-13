@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-5-44",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-13T10:29:03.839Z",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "cd37c14302eb10cfb1fde0d73f20c6a4e0ec868d2d65ffa8534e8b96089c2df9",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "main_statement": "K544.answer",
+  "scope": "The Notebook’s union is a lattice join. Lean represents each variety by its full set of identities, so join becomes intersection. It checks binary indecomposability and the effect of deleting a member from an arbitrary set of summands. A repeated term in an indexed family would already be removable.",
+  "decision_record_sha256": "ec8a61fc8cf3a8613076a1dcd402473bd6d8dd2d645810fd79838dc47583ff67",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-13T10:29:03.839Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 13 December 2026.",
+    "decision_record_sha256": "694703fc7ec9d920d09eb95b554ad19145ff49eed5011da8f6a994444b97002b",
+    "scope": "The stated contribution, subject to the limitations of the searches."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

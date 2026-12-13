@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-9-57",
+  "reviewed_on": "2026-12-13",
+  "source": {
+    "revision": "052b8f6d86626f152580e437ca15ba5ca5cd2004",
+    "manifest_sha256": "89a9c3a2d102dc035750cea3565da81e110b37d4fa1583ea46d69e91a2655e4e",
+    "batch_sha256": "7ae9d28ab0312c74b744d873a1d8ea4f63cf68efcabc3f8b1825c997ef3ad433"
+  },
+  "scope": "Two recorded builds produced identical proof exports, and the statement comparison, axiom audit, both Lean kernel checks and Nanoda passed.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K957",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "9e0d6880e176f13b7bb765c0bbb1b01ddbb410bfdd5396eaee83353f161bb695",
+  "axiom_audit": {
+    "declaration": "K957.skiba",
+    "output": "'K957.skiba' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "cae105cc2da7a4a9f308a3acd4aa1b1874a137e23e50828b347763a303e8a0b5"
+  }
+}
