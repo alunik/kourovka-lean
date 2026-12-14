@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-34",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "bf4073bc98462dbe3a1e19f99daceca471f2f3885e27ecf51171e23e58defe46",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "Kazarin.kourovka_12_34",
+  "scope": "Lean counts each irreducible complex character once, retaining multiplicities when degrees coincide. It fixes the weights before the extension and proves the equivalence for every choice of coset representatives. The grouped table, construction by factor sets and shorter test are separate refinements in the written proof.",
+  "decision_record_sha256": "9097c846961ed65ba5b4219b50b32a1f6fabfaa743e4bfb2dfd2a2465b922d6f",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Johnson and Choi studied D(G) in Fourier analysis. Choi’s classifications at small fixed thresholds differ from Kazarin’s order-dependent bound. Turaev’s lift count and Robinson’s degree recovery already give a route to the statistic. The search through 14 December 2026 found no earlier application of these quotient weights to Kazarin’s full inequality."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-6-2",
+  "reviewed_on": "2026-12-14",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "13ade1370b5af2da9c209112e9cee74a8248723d993dbed9ee52c4445b01c654",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "scope": "The recorded clean build and frozen comparison of the main theorem passed, and the axiom audit, both Lean kernel checks and Nanoda covered all three theorems.",
+  "method": "Review of recorded proof checks against the frozen sources. No new build was run for publication.",
+  "lean": "leanprover/lean4:v4.36.0-rc1",
+  "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055",
+  "dependencies": {
+    "mathlib": "2cabef97b63d3275776b8b060d802de6a6fa1055"
+  },
+  "lake_target": "K62",
+  "source_manifest": "source.sha256",
+  "research_manifest_sha256": "13ade1370b5af2da9c209112e9cee74a8248723d993dbed9ee52c4445b01c654",
+  "axiom_audit": {
+    "declaration": "K62.kourovka_6_2",
+    "output": "'K62.kourovka_6_2' depends on axioms: [propext, Classical.choice, Quot.sound]",
+    "log_sha256": "031e285d9f6f6f32d196b7015af76ed571c6f726b603314ef3c9b8f9662fbcfc"
+  }
+}

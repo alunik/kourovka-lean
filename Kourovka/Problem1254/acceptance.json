@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-54",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "317f4b04cc9708659f376b6158551f52732e17daab99c2a17ed7abeca19d0a05",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K1254.kourovka_12_54",
+  "scope": "Lean constructs one group of term functions, proves normality of every value in its cover and rules out an order isomorphism with the full convex ℓ-subgroup lattice of every abelian ℓ-group. The inclusion order determines all lattice operations. The Conrad frame statement follows by definition.",
+  "decision_record_sha256": "d0e8a3561ea7927907e970c41c15d75f919dc81d59ac12e3be659882aea732ee",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "McCleary’s 1986 examples exclude even a normal-valued realization. Wehrung showed that countable ℓ-groups admit abelian realizations. The results of Iberkleid, Martínez and McGovern and of Ploščica and Wehrung extend this to normal-valued groups with at most ℵ₁ principal convex ℓ-subgroups. The sources checked through 14 December 2026 yielded no earlier normal-valued counterexample."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

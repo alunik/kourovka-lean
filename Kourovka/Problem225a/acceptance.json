@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-2-25a",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "da968ceb33000c8f8b1fed5bc6cee9c1ec029c1536eeafc414c09d3c5a213925",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K225.kourovka_2_25a",
+  "scope": "The Notebook asks which groups are linearly orderable in finitely many ways. Lean counts strict total orders on the given group with both translation laws. It proves the criterion both with and without a requirement that an order exist. The numerical bounds and equivalent formulation using eigenlines are written consequences.",
+  "decision_record_sha256": "94a9f6b4adcc3480ba46b6a659cdff867602685c7cf07634c885a590f7f8a055",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Iwasawa described orders using a whole chain of convex subgroups. Kokorin and Kopytov gave a test for relative convexity and already combined conjugates of a positive set over each orbit of jumps. The step here is to count the distinct unions obtained across all eligible individual subgroups. Medvedev and Lupini construct groups with prescribed numbers of orders. The sources checked through 14 December 2026 yielded no earlier unrestricted finiteness criterion of this form."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

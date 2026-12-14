@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-7-39",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "22bcc4417c60109e8d39a5bcfda85a3748317a265414e9507d6622537b80230b",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K739.exact_result",
+  "scope": "Lean uses the kernel of the concrete permutation action on the projective line. The written proof identifies its image with PSL₂(p). Lean proves the exact prime list and the integrality and nonvanishing criterion for the full matrix. The numerical checks at 41 and the bound on the moduli needed for a congruence test are separate from the formal theorem.",
+  "decision_record_sha256": "f95e80f068f05cc01b9bf6724e62106eecf33a817a682d666f1874eac1842a2b",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "At s = 1 the extra relation is redundant, so the large-prime obstruction follows from classical triangle group theory. Sunday already gives a sufficient special parameter. Finite-index homology formulas and known representation decompositions also yield rank tests of comparable size. The sources checked through 14 December 2026 yielded no earlier statement of this explicit normalized system for all s."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

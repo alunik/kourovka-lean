@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-17-45c",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "9a202c13ab022eb259bcb8389733548096ffe5c5143ccfb6f8413a534b597abc",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K1745.kourovka_17_45c",
+  "scope": "Lean supplies a finite group and a subgroup H whose order is coprime to its index. A normal subgroup D of order 11⁶ and index 5 in H gives the required Sylow tower. Lean then fixes L ≤ H and g and excludes containment in H for every conjugator in ⟨H,Lᵍ⟩. The proof uses GL₆(23) and a cyclic L. The exact order of L, the conjugacy class assertion and the simple quotient are established in the written proof.",
+  "decision_record_sha256": "3b8af246856607d12bbb93167ea40ec69f421a06f2fa210a5ceb4ca72e395990",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Gross and Vdovin–Revin used the additional scalar action available when a cycle’s fixed line is split off to exhibit subgroups that cannot embed in a Hall subgroup. Here a cyclic subgroup starts inside H and can be moved back only by leaving the generated subgroup. Nesterov’s example for part (b) has a quotient S₄ that rules out a Sylow tower. The positive result for groups with the full Sylow property has a stronger ambient hypothesis. The sources checked through 14 December 2026 yielded no earlier answer to part (c)."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

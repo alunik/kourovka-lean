@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-20-111",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "81e151c733bf8fa4abeb5655f805cbff81a396d9b99a2011e6f1769df3fa855f",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K20111.kourovka_20_111",
+  "scope": "The proof gives one group for all four requirements and uses the same group in every field universe. For each element and input letter, Lean supplies an output letter and one group element acting on every possible suffix. Iterating this rule gives sections at all vertices. The action laws give inverses and the kernel is trivial. Hereditary just infiniteness covers arbitrary finite-index subgroups and their arbitrary nontrivial normal subgroups.",
+  "decision_record_sha256": "4df2e0fea4d06af37345227bfacc24a1ddb707bdbf668e6fc01e85aa1380926c",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Veronelli’s theorem and results of Nikolov and Segal already yield abstract hereditary just infiniteness here. The classical one-variable Nottingham group embeds by acting on one coordinate, so its known nonlinearity also applies. Genevois, Lonjou and Urech use trees of blowups for an action of birational maps by almost automorphisms. The sources checked through 14 December 2026 yielded no earlier example combining all four properties with a faithful rooted-tree action closed under sections."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

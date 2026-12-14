@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-8-14b",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "0935f3200acb0d54d7eb2722af37ecf9f5c770eefabb8a8da77d121c0d6e44f9",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K814.kourovka_8_14b",
+  "scope": "Lean quantifies over all embeddings into torsion-free locally nilpotent groups. It treats equations and inequations together, with arbitrary finite tuples of parameters and variables. The same group has a subgroup distinct from both the identity subgroup and the whole group, invariant under all automorphisms. The proof supplies the amalgamation theorem it uses.",
+  "decision_record_sha256": "c88630fd10de4997fea5c4f0acc904248f7856f4a45b26928ec8f28a4703fa3c",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Maier and Leinen developed the amalgamation and extension results. Leinen also described uncountable closed groups with different orders of their rank-one factors. The argument here makes two elements of one group distinguishable by the number of levels above them. Thomas’s locally finite examples concern periodic groups. The sources checked through 14 December 2026 yielded no earlier counterexample for LN⁺."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

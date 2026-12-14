@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-9-44",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "0449c5c6a84bfc62bdd4e4df9fa03f683f131fc8431cc4f760374d07d673f2bd",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K944.kourovka_9_44",
+  "scope": "Poletskikh asks for a description among locally compact locally soluble groups. Lean proves an equivalence in the wider Hausdorff setting. It takes the full inverse image of each compact set under each positive power map and fixes the input separation before choosing the finite set.",
+  "decision_record_sha256": "a13ebdd6d97fa0c89af606155fc0ebb0dec1b887882eaf0ebf8b4423201eb664",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Poletskikh reduced the nilpotent case to the periodic part in 1975 and gave a soluble example where this fails. In the discrete case layer compactness is the weak cancellation law studied by Bonatto, Dikranjan and Toller. Classical bounds on the number of distinct products do not control separation for arbitrary compact sets. The sources checked through 14 December 2026 yielded no earlier statement of this equivalence."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

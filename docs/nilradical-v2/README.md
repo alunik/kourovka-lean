@@ -1,5 +1,7 @@
 # Nilradical v2.0.0 · December 2026
 
+The [fifth collection](round-5.md) adds 15 further projects and their proof sketches.
+
 The [fourth collection](round-4.md) adds 13 further projects and their proof sketches.
 
 The [third collection](round-3.md) adds 14 further projects and their proof sketches.

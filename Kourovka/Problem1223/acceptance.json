@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-12-23",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "0ebe5876f1837480ea794fbb5008ff920876a9701c152a29bbcd7c633663870a",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K1223.kourovka_12_23",
+  "scope": "Gutsan asks for the least length at which every tuple admits a nonidentity permutation preserving its given product. Lean quantifies over all tuples, including those with repetitions, and proves that the recurrence gives this minimum. It also proves both finite lower bounds.",
+  "decision_record_sha256": "e39e900631c4d0d5bfd0b9bac0257afd26eacfd1857d0250c1ebcdc4d6b6c1de",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Passman proved n + 1 ≤ p(Sₙ) < 2√(n!) for n ≥ 3. His value n for the rewritable degree allows two arbitrary orders to agree. Robison reported p(S₅) = 8 in 1990. His full algorithm was unavailable for comparison. The search through 14 December 2026 found no earlier instance of the stated growth bound. The general subset method and the small values have prior work."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

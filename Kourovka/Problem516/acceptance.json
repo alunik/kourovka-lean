@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-5-16",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "d0603370980d0c498f7f923f31a89a0998d57afb12b06face599385566c7bba9",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K516.kourovka_5_16",
+  "scope": "The Notebook allows the field and dimension to vary with the finitely generated subgroup. Lean supplies the same field ℂ throughout and rules out an injective homomorphism to any finitely presented group. It proves the required fact about free generation in a finitely presented complex linear group within the formalization.",
+  "decision_record_sha256": "80428f401f3ee9e9fe88dc8bea12cda1a8f6dbebd778c56484e06c68f1696571",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Baumslag, Cannonito and Miller proved the bounded-degree case in 1977. Their separate example with a locally solvable word problem contains finitely generated groups that are not linear. Yang and Zhang used Kazachkov’s work to encode nonhalting in free generation. Here the key step preserves the test after arbitrary homomorphisms, so an embedding of the entire union would enumerate a set that is not computably enumerable. The sources checked through 14 December 2026 yielded no earlier resolution of the unrestricted question."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}

@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "result_id": "kourovka-14-17",
+  "decision": "accepted",
+  "reviewer_role": "Human statement verifier",
+  "accepted_at": "2026-12-14T09:45:16.607Z",
+  "source": {
+    "revision": "a46e19a0c3c2b6f007b5635072a08af9f70796c5",
+    "manifest_sha256": "dbba8fb188f2850baba36671965ea36ad104b9e13494a1d330f01ed0859a6a13",
+    "batch_sha256": "765c04e6e081fb72b0312b2cdd247cb97ad8fedcf80c8c12951b63eefd08f85b"
+  },
+  "main_statement": "K1417.kourovka_14_17",
+  "scope": "Bardakov asks for generators and defining relations of the full subgroup IMA(Fₙ). Lean tests every word modulo the second derived subgroup and uses rank n + 3 for arbitrary natural n. It proves that positive words reach the entire subgroup and that every monoid satisfying the short relations respects all equalities between these words.",
+  "decision_record_sha256": "e5bb293b16c88b3083d8dcc6130f6c49bf85f1036612dc8ac16b6f0871dbf9fe",
+  "priority_review": {
+    "decision": "accepted",
+    "accepted_at": "2026-12-14T09:45:16.607Z",
+    "accepted_wording": "We found no earlier complete solution to the stated contribution in the sources checked through 14 December 2026.",
+    "decision_record_sha256": "1a1d008fbe40ad3e621bd6032450db7bcab2286c36541c97437b880b2767857b",
+    "scope": "Reidemeister–Schreier rewriting applied to Nielsen’s presentation already gives a subgroup presentation. Satoh identified this kernel using Bachmuth’s work and proved that no finite generating set exists. The sources checked through 14 December 2026 yielded no earlier presentation for this kernel combining individual cyclic witnesses for the generators with uniformly bounded positive monoid relations."
+  },
+  "limits": "Acceptance concerns the correspondence of the main Lean statement with the stated question. The proof sketch is separate and has not been refereed."
+}
